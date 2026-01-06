@@ -1,0 +1,13 @@
+id,task,day,priority,category,status,notes,created_date,created_time,completed_date
+1,complete python assignment,monday,3,study,completed,finish all questions before deadline,2026-01-01,09:30:00,2026-01-02
+2,morning workout,monday,2,health,completed,30 minutes cardio,2026-01-01,10:15:00,2026-01-01
+3,grocery shopping,tuesday,2,personal,pending,buy vegetables and fruits,2026-01-01,14:20:00,
+4,team meeting presentation,wednesday,3,work,pending,prepare slides for quarterly review,2026-01-02,11:00:00,
+5,call mom,wednesday,1,personal,completed,weekly catch up call,2026-01-02,16:45:00,2026-01-03
+6,study data structures,thursday,3,study,pending,chapter 5 and 6,2026-01-03,08:00:00,
+7,clean room,friday,1,personal,pending,organize desk and closet,2026-01-03,19:30:00,
+8,movie night with friends,friday,1,personal,pending,book tickets for new release,2026-01-04,12:00:00,
+9,yoga session,saturday,2,health,completed,morning stretches,2026-01-04,07:00:00,2026-01-05
+10,read book,sunday,1,personal,pending,finish current chapter,2026-01-05,15:00:00,
+11,meal prep for week,sunday,2,health,pending,prepare lunch boxes,2026-01-05,10:30:00,
+12,review notes for exam,tuesday,3,study,pending,go through all lecture notes,2026-01-02,20:00:00,
